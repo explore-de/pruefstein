@@ -1,7 +1,7 @@
 services:
 
   postgres:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     networks:
       default:
